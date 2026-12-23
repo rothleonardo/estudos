@@ -1,3 +1,4 @@
-/temp
+temp/
 .env
 *.log
+rascunho.txt
